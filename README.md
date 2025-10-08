@@ -10,8 +10,6 @@ This project is a web-based call transfer workflow that shows working hours, tra
 
 #Usage
 
-1)Open calltransfer.html in a browser.
+1)here is the link https://github.com/GeethanjaliPPython/call-transfer-helper/blob/main/calltransfer.html
 
-2)here is link [calltransfer.html](https://github.com/GeethanjaliPPython/call-transfer-workflow/blob/main/calltransfer.html)
-
-3)Optional: Customize city, working hours, messages, and number.
+2)Optional: Customize city, working hours, messages, and number.
