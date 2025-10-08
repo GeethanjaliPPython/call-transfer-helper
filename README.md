@@ -12,6 +12,6 @@ This project is a web-based call transfer workflow that shows working hours, tra
 
 1)Open calltransfer.html in a browser.
 
-2)Update the webhook URL https://cloud.activepieces.com/api/v1/webhooks/XzlM7ALud6SjHF7Engblo
+2)here is link [calltransfer.html](https://github.com/GeethanjaliPPython/call-transfer-workflow/blob/main/calltransfer.html)
 
 3)Optional: Customize city, working hours, messages, and number.
